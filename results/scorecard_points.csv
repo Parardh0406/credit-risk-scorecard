@@ -1,0 +1,72 @@
+Feature,Bin,WoE,Points
+checking_status,0<=X<200,-0.4121167442115152,23
+checking_status,<0,-0.7589433588395448,15
+checking_status,>=200,0.11361900320714073,35
+checking_status,no checking,1.1760827777589393,58
+credit_history,all paid,-1.0464045264518207,13
+credit_history,critical/other existing credit,0.6949881939843872,45
+credit_history,delayed previously,-0.13635545550114178,29
+credit_history,existing paid,-0.07841242020077546,31
+credit_history,no credits/all paid,-1.1181842088459517,12
+savings_status,100<=X<500,-0.10131418448745981,29
+savings_status,500<=X<1000,0.6855038312473773,49
+savings_status,<100,-0.2964117879765699,25
+savings_status,>=1000,0.9359395248495946,55
+savings_status,no known savings,0.847744015098748,53
+duration,"(-inf, 12.0]",0.49154723848421705,43
+duration,"(12.0, 15.0]",0.4843729424959264,43
+duration,"(15.0, 24.0]",-0.19572386895853444,27
+duration,"(24.0, 30.0]",-0.12905615301953013,29
+duration,"(30.0, inf]",-0.6266255760383863,17
+property_magnitude,car,-0.03329594895018702,32
+property_magnitude,life insurance,0.05045808250785101,32
+property_magnitude,no known property,-0.6808308844531904,25
+property_magnitude,real estate,0.46802894051502086,37
+employment,1<=X<4,0.07715569430745636,34
+employment,4<=X<7,0.507796957308095,42
+employment,<1,-0.5745318965770707,21
+employment,>=7,0.19420834443390467,36
+employment,unemployed,-0.6823284670327779,18
+purpose,business,-0.21488052603480412,27
+purpose,domestic appliance,-0.07177968239413073,30
+purpose,education,-0.8894895855958384,10
+purpose,furniture/equipment,-0.11109678573496562,29
+purpose,new car,-0.171143651757381,28
+purpose,other,-0.2461330695389086,26
+purpose,radio/tv,0.3898556971810882,41
+purpose,repairs,-0.35434665417914124,23
+purpose,retraining,0.26469255422708216,38
+purpose,used car,0.5442774164462436,45
+other_payment_plans,bank,-0.7431534825439061,16
+other_payment_plans,none,0.1765396406437199,36
+other_payment_plans,stores,-0.31871247297673605,25
+housing,for free,-0.4977352977602813,26
+housing,own,0.21600018233239093,35
+housing,rent,-0.4679248711634119,26
+foreign_worker,no,1.5162680067995675,68
+foreign_worker,yes,-0.04356347730341703,31
+credit_amount,"(-inf, 1248.2]",-0.06649865307492633,31
+credit_amount,"(1248.2, 1919.0]",0.3346522619018214,37
+credit_amount,"(1919.0, 2788.8]",0.023810648693718607,32
+credit_amount,"(2788.8, 4738.0]",0.17467820748138657,35
+credit_amount,"(4738.0, inf]",-0.40841911705734624,26
+age,"(-inf, 26.0]",-0.3466764067954546,27
+age,"(26.0, 30.6]",-0.06833676821203373,31
+age,"(30.6, 36.0]",0.1416494645760264,34
+age,"(36.0, 44.0]",0.2580598164204376,36
+age,"(44.0, inf]",0.10894693062313651,33
+personal_status,female div/dep/mar,-0.24371992688605393,26
+personal_status,male div/sep,-0.31736797369614306,24
+personal_status,male mar/wid,0.06925689055344078,34
+personal_status,male single,0.16574806864208735,36
+installment_commitment,1,0.28356709688400195,43
+installment_commitment,2,0.20965233598982813,40
+installment_commitment,3,-0.10191396157625121,28
+installment_commitment,4,-0.14642237984421064,26
+other_parties,co applicant,-0.583725745615804,21
+other_parties,guarantor,0.45604604302937224,40
+other_parties,none,0.008550264648909487,32
+job,high qualif/self emp/mgmt,-0.2008016232164036,35
+job,skilled,0.04272318157410312,31
+job,unemp/unskilled non res,-0.8418924418202957,43
+job,unskilled resident,0.10186568475447023,31
